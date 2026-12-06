@@ -1,0 +1,35 @@
+id,date,source,text,rating,label_type,label_theme,label_group
+1,2026-09-13,hand_written,"Keeps logging me out every few minutes, so irritating",2,pain_point,Login/Account,
+2,2026-09-16,hand_written,The password reset link is broken and support never answered,1,pain_point,Login/Account,
+3,2026-09-19,hand_written,"Way too slow on my old phone, takes ages to load notes",2,pain_point,Performance,
+4,2026-09-22,hand_written,Scrolling is choppy and the whole thing stutters,3,pain_point,Performance,
+5,2026-09-25,hand_written,"Update broke everything, my pages wont open anymore",1,pain_point,Reliability,
+6,2026-09-28,hand_written,"Randomly closes while I am writing, lost my work twice",2,pain_point,Reliability,
+7,2026-10-01,hand_written,"Subscription is a rip off, features I used to have are now paywalled",1,pain_point,Pricing,
+8,2026-10-04,hand_written,Cant believe they want money for basic stuff,2,pain_point,Pricing,
+9,2026-10-07,hand_written,"No alerts for my deadlines, missed an assignment because of it",2,pain_point,Notifications,
+10,2026-10-10,hand_written,Notifications are way too noisy and I cant mute them,2,pain_point,Notifications,
+11,2026-10-13,hand_written,"Reached out about a billing problem, zero response for weeks",1,pain_point,Support,
+12,2026-10-16,hand_written,Help section is useless and the team doesnt reply,2,pain_point,Support,
+13,2026-10-19,hand_written,"Setup was a nightmare, nothing explains where to begin",2,pain_point,Onboarding,
+14,2026-10-22,hand_written,Good app but learning it took way too long,3,pain_point,Onboarding,
+15,2026-10-25,hand_written,"Menus are a mess, hard to find simple settings",3,pain_point,UI/UX,
+16,2026-10-28,hand_written,Text is too small and the layout feels cramped,3,pain_point,UI/UX,
+17,2026-10-31,hand_written,"Images wont upload, just says failed every time",2,pain_point,Reliability,
+18,2026-11-03,hand_written,Tags and folders are a pain to manage,3,pain_point,Other,
+19,2026-11-06,hand_written,Would love a Kanban board view,4,feature_request,,H1
+20,2026-11-09,hand_written,Please add a kanban style board for tasks,4,feature_request,,H1
+21,2026-11-12,hand_written,Can we get a way to share notes with a link,4,feature_request,,H2
+22,2026-11-15,hand_written,I wish I could publish a page publicly with a link,4,feature_request,,H2
+23,2026-11-18,hand_written,Add support for handwriting with a stylus,4,feature_request,,H3
+24,2026-11-21,hand_written,It would be so good to write with my pen on the tablet,4,feature_request,,H3
+25,2026-09-10,hand_written,Need a web clipper for saving articles,4,feature_request,,H4
+26,2026-09-13,hand_written,Please make a browser extension to save pages,4,feature_request,,H4
+27,2026-09-16,hand_written,Whoever designed this did a fantastic job,5,praise,UI/UX,
+28,2026-09-19,hand_written,Perfect for keeping my life organised,5,praise,General praise,
+29,2026-09-22,hand_written,"Use it every day, couldn't live without it",5,praise,General praise,
+30,2026-09-25,hand_written,"Fast and reliable, really happy with it",5,praise,General praise,
+31,2026-09-28,hand_written,"Just downloaded, will see how it goes",3,neutral,,
+32,2026-10-01,hand_written,Do you have a version for Linux?,3,neutral,,
+33,2026-10-04,hand_written,My team of ten uses this for projects,4,neutral,,
+34,2026-10-07,hand_written,Switched from another app last month,4,neutral,,

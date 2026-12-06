@@ -1,0 +1,53 @@
+id,date,source,text,rating,label_type,label_theme,label_group
+1,2026-09-12,hand_written,"Takes forever to open a page on my phone, constantly spinning",2,pain_point,Performance,
+2,2026-09-17,hand_written,Lags so bad when typing in a long doc. Please fix,2,pain_point,Performance,
+3,2026-09-22,hand_written,Battery drain is crazy since last version,2,pain_point,Performance,
+4,2026-09-27,hand_written,Love the app but the sync is so slow it's painful,3,pain_point,Performance,
+5,2026-10-02,hand_written,"Great concept, but it keeps freezing when I add images",3,pain_point,Performance,
+6,2026-10-07,hand_written,Since the update the app crashes on launch. Uninstalling.,1,pain_point,Reliability,
+7,2026-10-12,hand_written,"My notes disappeared after sync, lost a week of work!!",1,pain_point,Reliability,
+8,2026-10-17,hand_written,Widgets stopped working after the latest update,2,pain_point,Reliability,
+9,2026-10-22,hand_written,"Offline mode doesnt work, everything disappears without internet",2,pain_point,Reliability,
+10,2026-10-27,hand_written,App is ok but exporting always fails with an error,3,pain_point,Reliability,
+11,2026-11-01,hand_written,"Cant log in with Google anymore, it just loops back to the sign in screen",1,pain_point,Login/Account,
+12,2026-11-06,hand_written,Verification email never arrives so I cant access my account,1,pain_point,Login/Account,
+13,2026-11-11,hand_written,"Price went up again, not worth it for students",2,pain_point,Pricing,
+14,2026-11-16,hand_written,Why is the paid plan so expensive compared to alternatives,2,pain_point,Pricing,
+15,2026-11-21,hand_written,Not happy. Subscription charged me twice and refund is taking weeks,1,pain_point,Pricing,
+16,2026-09-07,hand_written,Reminders come an hour late or not at all,2,pain_point,Notifications,
+17,2026-09-12,hand_written,I keep getting the same notification three times,2,pain_point,Notifications,
+18,2026-09-17,hand_written,Contacted support twice and nobody got back to me,1,pain_point,Support,
+19,2026-09-22,hand_written,Customer service gave me a copy paste answer that did not help,2,pain_point,Support,
+20,2026-09-27,hand_written,"I had no idea how to start, the tutorial skips the basics",3,pain_point,Onboarding,
+21,2026-10-02,hand_written,"Too complicated for a first time user, took me ages to figure out",2,pain_point,Onboarding,
+22,2026-10-07,hand_written,Interface is cluttered and the buttons are tiny on my phone,3,pain_point,UI/UX,
+23,2026-10-12,hand_written,"The new design is confusing, I cant find anything anymore",2,pain_point,UI/UX,
+24,2026-10-17,hand_written,"Search is useless, never finds what I typed",2,pain_point,Other,
+25,2026-10-22,hand_written,"Annoying ads popup every time, ruined the experience",1,pain_point,Other,
+26,2026-10-27,hand_written,Please add offline mode,4,feature_request,,F1
+27,2026-11-01,hand_written,"Would love to use it without internet, an offline option would be great",4,feature_request,,F1
+28,2026-11-06,hand_written,We need offline access when travelling,4,feature_request,,F1
+29,2026-11-11,hand_written,Add dark mode please,4,feature_request,,F2
+30,2026-11-16,hand_written,A dark theme would be amazing at night,5,feature_request,,F2
+31,2026-11-21,hand_written,Can you add a home screen widget,4,feature_request,,F3
+32,2026-09-07,hand_written,I wish there was a widget to see tasks quickly,4,feature_request,,F3
+33,2026-09-12,hand_written,Please let me export pages as PDF,4,feature_request,,F4
+34,2026-09-17,hand_written,Would be great to download a note as PDF,4,feature_request,,F4
+35,2026-09-22,hand_written,Add integration with Google Calendar,4,feature_request,,F5
+36,2026-09-27,hand_written,It would be nice to sync with my calendar app,4,feature_request,,F5
+37,2026-10-02,hand_written,We need more templates for students,4,feature_request,,F6
+38,2026-10-07,hand_written,I wish there were more ready made templates,4,feature_request,,F6
+39,2026-10-12,hand_written,Please add comments and mentions for teammates,4,feature_request,,F7
+40,2026-10-17,hand_written,I wish teams could comment on shared pages,4,feature_request,,F7
+41,2026-10-22,hand_written,"Best note app I have used, so smooth",5,praise,General praise,
+42,2026-10-27,hand_written,"Love the clean design, makes planning fun",5,praise,UI/UX,
+43,2026-11-01,hand_written,Works great for organizing my studies,5,praise,General praise,
+44,2026-11-06,hand_written,"Super helpful for my team, highly recommend",5,praise,General praise,
+45,2026-11-11,hand_written,"Really good app, easy to use",4,praise,General praise,
+46,2026-11-16,hand_written,"Amazing, thank you!",5,praise,General praise,
+47,2026-11-21,hand_written,"Not bad at all, does what I need",4,praise,General praise,
+48,2026-09-07,hand_written,Using it for work since last year,4,neutral,,
+49,2026-09-12,hand_written,I use it on my tablet and laptop,4,neutral,,
+50,2026-09-17,hand_written,Installed it to try for a project,3,neutral,,
+51,2026-09-22,hand_written,Is there a student discount?,3,neutral,,
+52,2026-09-27,hand_written,"It is fine for now, just testing",3,neutral,,

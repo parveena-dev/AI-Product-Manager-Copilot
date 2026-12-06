@@ -1,0 +1,9 @@
+fastapi==0.115.*
+uvicorn[standard]
+python-multipart
+pandas
+scikit-learn
+openpyxl
+pypdf
+pytest
+httpx

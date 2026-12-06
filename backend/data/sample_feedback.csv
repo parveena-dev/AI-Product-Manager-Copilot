@@ -1,0 +1,219 @@
+id,date,source,text,label_type,label_theme,label_group
+1,2026-08-31,support_tickets,The dashboard loads slowly when I open a large workspace.,pain_point,Performance,
+2,2026-08-31,app_reviews,"New users get lost when creating their first workspace, the setup steps are unclear.",pain_point,Onboarding,
+3,2026-08-31,app_reviews,"I get duplicate notification emails for the same comment, it is annoying.",pain_point,Notifications,
+4,2026-08-31,support_tickets,The app crashes whenever I upload a CSV with more than 5000 rows.,pain_point,Reliability,
+5,2026-09-01,app_reviews,The onboarding process is confusing and takes too long.,pain_point,Onboarding,
+6,2026-09-01,interviews,The onboarding process is confusing and takes too long.,pain_point,Onboarding,
+7,2026-09-02,interviews,We imported feedback from three different sources last month.,neutral,,
+8,2026-09-03,feature_requests,Would love an integration with Jira for creating tickets.,feature_request,,F3-jira-integration
+9,2026-09-04,app_reviews,It took our team two days to get set up because the setup instructions are confusing.,pain_point,Onboarding,
+10,2026-09-04,feature_requests,We need the ability to export summaries as PDF files.,feature_request,,F1-export-pdf
+11,2026-09-04,app_reviews,"We cannot justify the cost, billing for extra seats is confusing.",pain_point,Pricing,
+12,2026-09-04,app_reviews,The theme summaries are excellent and save us hours every week.,praise,Insights,
+13,2026-09-04,feature_requests,We need API access to export raw feedback programmatically.,feature_request,,F6-api-access
+14,2026-09-04,support_tickets,There is a bug where filters reset after refreshing the page.,pain_point,Reliability,
+15,2026-09-05,support_tickets,"Support took three days to answer my ticket, very frustrating.",pain_point,Support,
+16,2026-09-05,app_reviews,Push notifications stopped working after the last update.,pain_point,Notifications,
+17,2026-09-06,feature_requests,"Please add a dark mode, the white screen hurts at night.",feature_request,,F4-dark-mode
+18,2026-09-07,survey,The sync broke again and my data went missing for an hour.,pain_point,Reliability,
+19,2026-09-07,app_reviews,It took our team two days to get set up because the setup instructions are confusing.,pain_point,Onboarding,
+20,2026-09-07,app_reviews,It took our team two days to get set up because the setup instructions are confusing.,pain_point,Onboarding,
+21,2026-09-08,interviews,Signing up was easy but the onboarding tutorial is hard to follow.,pain_point,Onboarding,
+22,2026-09-08,support_tickets,I use the app mostly on weekdays with my product team.,neutral,,
+23,2026-09-09,support_tickets,The theme summaries are excellent and save us hours every week.,praise,Insights,
+24,2026-09-09,interviews,The app crashes whenever I upload a CSV with more than 5000 rows.,pain_point,Reliability,
+25,2026-09-10,support_tickets,"New users get lost when creating their first workspace, the setup steps are unclear.",pain_point,Onboarding,
+26,2026-09-10,feature_requests,Would love Slack integration to get weekly theme digests.,feature_request,,F5-slack-alerts
+27,2026-09-10,feature_requests,Can you add a PDF export option for the insights report?,feature_request,,F1-export-pdf
+28,2026-09-10,survey,The help center articles are outdated and did not solve my problem.,pain_point,Support,
+29,2026-09-11,interviews,Push notifications stopped working after the last update.,pain_point,Notifications,
+30,2026-09-12,interviews,"We cannot justify the cost, billing for extra seats is confusing.",pain_point,Pricing,
+31,2026-09-13,survey,"Page load times are terrible, searching feedback lags for several seconds.",pain_point,Performance,
+32,2026-09-13,interviews,"Support was quick and very helpful, solved my issue in minutes.",praise,Support,
+33,2026-09-13,interviews,"Notifications sometimes arrive late, I miss important updates.",pain_point,Notifications,
+34,2026-09-13,interviews,"We cannot justify the cost, billing for extra seats is confusing.",pain_point,Pricing,
+35,2026-09-14,feature_requests,Add a filter for customer segment on the feedback page.,feature_request,,F2-segment-filter
+36,2026-09-14,feature_requests,Can you send theme summaries to a Slack channel?,feature_request,,F5-slack-alerts
+37,2026-09-15,support_tickets,The onboarding process is confusing and takes too long.,pain_point,Onboarding,
+38,2026-09-15,interviews,"The interface is clean and easy to use, great design.",praise,UI/UX,
+39,2026-09-15,app_reviews,Nobody replied to my support request and I had to ask twice.,pain_point,Support,
+40,2026-09-15,interviews,"I keep getting an error message when saving my work, it fails randomly.",pain_point,Reliability,
+41,2026-09-16,app_reviews,"I could not find the project setup guide, getting started was painful.",pain_point,Onboarding,
+42,2026-09-16,survey,The app is very slow and sometimes freezes when I import a big file.,pain_point,Performance,
+43,2026-09-16,feature_requests,We need API access to export raw feedback programmatically.,feature_request,,F6-api-access
+44,2026-09-17,interviews,"Notifications sometimes arrive late, I miss important updates.",pain_point,Notifications,
+45,2026-09-17,interviews,"Notifications sometimes arrive late, I miss important updates.",pain_point,Notifications,
+46,2026-09-17,support_tickets,"New users get lost when creating their first workspace, the setup steps are unclear.",pain_point,Onboarding,
+47,2026-09-17,feature_requests,It would be nice to have a dark theme option.,feature_request,,F4-dark-mode
+48,2026-09-18,app_reviews,The pricing is too expensive for small teams.,pain_point,Pricing,
+49,2026-09-19,app_reviews,Reports take forever to generate and the app becomes unresponsive.,pain_point,Performance,
+50,2026-09-20,interviews,Alerts arrive hours after the event so they are useless.,pain_point,Notifications,
+51,2026-09-21,survey,Invoices are unclear and the price keeps increasing.,pain_point,Pricing,
+52,2026-09-21,survey,The onboarding process is confusing and takes too long.,pain_point,Onboarding,
+53,2026-09-21,support_tickets,It took our team two days to get set up because the setup instructions are confusing.,pain_point,Onboarding,
+54,2026-09-23,app_reviews,The theme summaries are excellent and save us hours every week.,praise,Insights,
+55,2026-09-23,survey,The app is very slow and sometimes freezes when I import a big file.,pain_point,Performance,
+56,2026-09-23,support_tickets,"Performance has degraded, everything feels slow lately.",pain_point,Performance,
+57,2026-09-23,support_tickets,It took our team two days to get set up because the setup instructions are confusing.,pain_point,Onboarding,
+58,2026-09-24,support_tickets,The support team is fantastic and friendly.,praise,Support,
+59,2026-09-25,survey,"I get duplicate notification emails for the same comment, it is annoying.",pain_point,Notifications,
+60,2026-09-25,support_tickets,"I get duplicate notification emails for the same comment, it is annoying.",pain_point,Notifications,
+61,2026-09-25,interviews,There is a bug where filters reset after refreshing the page.,pain_point,Reliability,
+62,2026-09-25,feature_requests,Please add export to PDF for reports.,feature_request,,F1-export-pdf
+63,2026-09-26,feature_requests,It would be helpful to segment feedback by customer type.,feature_request,,F2-segment-filter
+64,2026-09-26,support_tickets,"I keep getting an error message when saving my work, it fails randomly.",pain_point,Reliability,
+65,2026-09-26,feature_requests,"Please add a dark mode, the white screen hurts at night.",feature_request,,F4-dark-mode
+66,2026-09-26,survey,Customer support was unhelpful and just sent generic links.,pain_point,Support,
+67,2026-09-28,interviews,Signing up was easy but the onboarding tutorial is hard to follow.,pain_point,Onboarding,
+68,2026-09-29,survey,The help center articles are outdated and did not solve my problem.,pain_point,Support,
+69,2026-09-29,support_tickets,"Notifications sometimes arrive late, I miss important updates.",pain_point,Notifications,
+70,2026-09-29,interviews,Our team has five product managers using the workspace.,neutral,,
+71,2026-09-29,interviews,"New users get lost when creating their first workspace, the setup steps are unclear.",pain_point,Onboarding,
+72,2026-09-29,app_reviews,The app is very slow and sometimes freezes when I import a big file.,pain_point,Performance,
+73,2026-09-29,app_reviews,Nobody replied to my support request and I had to ask twice.,pain_point,Support,
+74,2026-09-29,interviews,The jump from the starter plan to the pro plan is too steep and unfair.,pain_point,Pricing,
+75,2026-10-01,app_reviews,"I could not find the project setup guide, getting started was painful.",pain_point,Onboarding,
+76,2026-10-01,feature_requests,"Please add a dark mode, the white screen hurts at night.",feature_request,,F4-dark-mode
+77,2026-10-02,interviews,The app is very slow and sometimes freezes when I import a big file.,pain_point,Performance,
+78,2026-10-02,interviews,"The interface is clean and easy to use, great design.",praise,UI/UX,
+79,2026-10-02,interviews,The notification settings are confusing and I cannot turn off alerts.,pain_point,Notifications,
+80,2026-10-02,feature_requests,Can you add Jira sync so insights become tickets automatically?,feature_request,,F3-jira-integration
+81,2026-10-03,app_reviews,The sync broke again and my data went missing for an hour.,pain_point,Reliability,
+82,2026-10-03,survey,Love how the insights dashboard shows what customers care about.,praise,Insights,
+83,2026-10-04,feature_requests,I wish I could filter feedback by user segment or plan.,feature_request,,F2-segment-filter
+84,2026-10-05,feature_requests,We need the ability to export summaries as PDF files.,feature_request,,F1-export-pdf
+85,2026-10-05,feature_requests,Add REST API endpoints for the themes data.,feature_request,,F6-api-access
+86,2026-10-05,app_reviews,"Performance has degraded, everything feels slow lately.",pain_point,Performance,
+87,2026-10-06,interviews,"I keep getting an error message when saving my work, it fails randomly.",pain_point,Reliability,
+88,2026-10-06,interviews,"Support took three days to answer my ticket, very frustrating.",pain_point,Support,
+89,2026-10-07,support_tickets,The support team is fantastic and friendly.,praise,Support,
+90,2026-10-07,interviews,We imported feedback from three different sources last month.,neutral,,
+91,2026-10-07,app_reviews,"I love the new roadmap view, it is clear and helpful for planning.",praise,Roadmap,
+92,2026-10-08,feature_requests,Please add Slack alerts when a new pain point trends upward.,feature_request,,F5-slack-alerts
+93,2026-10-08,app_reviews,The dashboard loads slowly when I open a large workspace.,pain_point,Performance,
+94,2026-10-08,interviews,Push notifications stopped working after the last update.,pain_point,Notifications,
+95,2026-10-08,feature_requests,"Add dark mode support, my eyes would thank you.",feature_request,,F4-dark-mode
+96,2026-10-08,interviews,"We cannot justify the cost, billing for extra seats is confusing.",pain_point,Pricing,
+97,2026-10-09,support_tickets,The notification settings are confusing and I cannot turn off alerts.,pain_point,Notifications,
+98,2026-10-09,app_reviews,"New users get lost when creating their first workspace, the setup steps are unclear.",pain_point,Onboarding,
+99,2026-10-09,app_reviews,"I could not find the project setup guide, getting started was painful.",pain_point,Onboarding,
+100,2026-10-10,survey,The sync broke again and my data went missing for an hour.,pain_point,Reliability,
+101,2026-10-10,feature_requests,Please add a Jira integration to push stories directly.,feature_request,,F3-jira-integration
+102,2026-10-10,interviews,The onboarding process is confusing and takes too long.,pain_point,Onboarding,
+103,2026-10-12,app_reviews,"I could not find the project setup guide, getting started was painful.",pain_point,Onboarding,
+104,2026-10-12,support_tickets,Exports fail with a server error about once a day.,pain_point,Reliability,
+105,2026-10-12,app_reviews,"Page load times are terrible, searching feedback lags for several seconds.",pain_point,Performance,
+106,2026-10-13,survey,We imported feedback from three different sources last month.,neutral,,
+107,2026-10-13,feature_requests,"Please add a dark mode, the white screen hurts at night.",feature_request,,F4-dark-mode
+108,2026-10-13,app_reviews,Nobody replied to my support request and I had to ask twice.,pain_point,Support,
+109,2026-10-14,app_reviews,The pricing is too expensive for small teams.,pain_point,Pricing,
+110,2026-10-14,app_reviews,The app is very slow and sometimes freezes when I import a big file.,pain_point,Performance,
+111,2026-10-14,support_tickets,Reports take forever to generate and the app becomes unresponsive.,pain_point,Performance,
+112,2026-10-15,survey,It took our team two days to get set up because the setup instructions are confusing.,pain_point,Onboarding,
+113,2026-10-16,interviews,The notification settings are confusing and I cannot turn off alerts.,pain_point,Notifications,
+114,2026-10-16,survey,It took our team two days to get set up because the setup instructions are confusing.,pain_point,Onboarding,
+115,2026-10-16,interviews,Love how the insights dashboard shows what customers care about.,praise,Insights,
+116,2026-10-17,feature_requests,It would be great to download the dashboard as a PDF.,feature_request,,F1-export-pdf
+117,2026-10-18,survey,The pricing is too expensive for small teams.,pain_point,Pricing,
+118,2026-10-18,survey,Reports take forever to generate and the app becomes unresponsive.,pain_point,Performance,
+119,2026-10-19,support_tickets,"Performance has degraded, everything feels slow lately.",pain_point,Performance,
+120,2026-10-19,interviews,Nobody replied to my support request and I had to ask twice.,pain_point,Support,
+121,2026-10-19,interviews,Reports take forever to generate and the app becomes unresponsive.,pain_point,Performance,
+122,2026-10-20,survey,"New users get lost when creating their first workspace, the setup steps are unclear.",pain_point,Onboarding,
+123,2026-10-20,feature_requests,Please let us filter feedback by customer segment.,feature_request,,F2-segment-filter
+124,2026-10-20,survey,"I get duplicate notification emails for the same comment, it is annoying.",pain_point,Notifications,
+125,2026-10-20,support_tickets,Love how the insights dashboard shows what customers care about.,praise,Insights,
+126,2026-10-21,feature_requests,"Please add a dark mode, the white screen hurts at night.",feature_request,,F4-dark-mode
+127,2026-10-21,survey,The support team is fantastic and friendly.,praise,Support,
+128,2026-10-21,app_reviews,"I keep getting an error message when saving my work, it fails randomly.",pain_point,Reliability,
+129,2026-10-22,survey,"I get duplicate notification emails for the same comment, it is annoying.",pain_point,Notifications,
+130,2026-10-22,feature_requests,Please add Slack alerts when a new pain point trends upward.,feature_request,,F5-slack-alerts
+131,2026-10-22,support_tickets,Reports take forever to generate and the app becomes unresponsive.,pain_point,Performance,
+132,2026-10-23,app_reviews,I use the app mostly on weekdays with my product team.,neutral,,
+133,2026-10-23,feature_requests,Add REST API endpoints for the themes data.,feature_request,,F6-api-access
+134,2026-10-24,support_tickets,Exports fail with a server error about once a day.,pain_point,Reliability,
+135,2026-10-24,survey,Invoices are unclear and the price keeps increasing.,pain_point,Pricing,
+136,2026-10-25,app_reviews,"New users get lost when creating their first workspace, the setup steps are unclear.",pain_point,Onboarding,
+137,2026-10-26,feature_requests,We need API access to export raw feedback programmatically.,feature_request,,F6-api-access
+138,2026-10-26,support_tickets,Signing up was easy but the onboarding tutorial is hard to follow.,pain_point,Onboarding,
+139,2026-10-27,survey,"Support took three days to answer my ticket, very frustrating.",pain_point,Support,
+140,2026-10-28,support_tickets,The dashboard loads slowly when I open a large workspace.,pain_point,Performance,
+141,2026-10-29,app_reviews,"I love the new roadmap view, it is clear and helpful for planning.",praise,Roadmap,
+142,2026-10-29,survey,Reports take forever to generate and the app becomes unresponsive.,pain_point,Performance,
+143,2026-10-30,app_reviews,Signing up was easy but the onboarding tutorial is hard to follow.,pain_point,Onboarding,
+144,2026-10-30,support_tickets,"Performance has degraded, everything feels slow lately.",pain_point,Performance,
+145,2026-10-30,app_reviews,The sync broke again and my data went missing for an hour.,pain_point,Reliability,
+146,2026-10-30,feature_requests,Please add a Jira integration to push stories directly.,feature_request,,F3-jira-integration
+147,2026-10-31,support_tickets,The pricing is too expensive for small teams.,pain_point,Pricing,
+148,2026-10-31,feature_requests,Would love Slack integration to get weekly theme digests.,feature_request,,F5-slack-alerts
+149,2026-10-31,support_tickets,"Notifications sometimes arrive late, I miss important updates.",pain_point,Notifications,
+150,2026-11-01,support_tickets,I use the app mostly on weekdays with my product team.,neutral,,
+151,2026-11-01,interviews,Push notifications stopped working after the last update.,pain_point,Notifications,
+152,2026-11-01,feature_requests,Please add export to PDF for reports.,feature_request,,F1-export-pdf
+153,2026-11-02,interviews,"New users get lost when creating their first workspace, the setup steps are unclear.",pain_point,Onboarding,
+154,2026-11-02,feature_requests,Add a filter for customer segment on the feedback page.,feature_request,,F2-segment-filter
+155,2026-11-02,app_reviews,The help center articles are outdated and did not solve my problem.,pain_point,Support,
+156,2026-11-04,survey,Exports fail with a server error about once a day.,pain_point,Reliability,
+157,2026-11-04,interviews,I use the app mostly on weekdays with my product team.,neutral,,
+158,2026-11-04,support_tickets,"Really enjoy the new layout, everything is simple and intuitive.",praise,UI/UX,
+159,2026-11-04,survey,"Performance has degraded, everything feels slow lately.",pain_point,Performance,
+160,2026-11-04,feature_requests,Please provide a public API so we can pull insights into our BI tool.,feature_request,,F6-api-access
+161,2026-11-05,app_reviews,Reports take forever to generate and the app becomes unresponsive.,pain_point,Performance,
+162,2026-11-05,feature_requests,Would love Slack integration to get weekly theme digests.,feature_request,,F5-slack-alerts
+163,2026-11-05,app_reviews,"We cannot justify the cost, billing for extra seats is confusing.",pain_point,Pricing,
+164,2026-11-05,feature_requests,We need the ability to export summaries as PDF files.,feature_request,,F1-export-pdf
+165,2026-11-05,app_reviews,Invoices are unclear and the price keeps increasing.,pain_point,Pricing,
+166,2026-11-05,interviews,The app crashes whenever I upload a CSV with more than 5000 rows.,pain_point,Reliability,
+167,2026-11-05,interviews,Signing up was easy but the onboarding tutorial is hard to follow.,pain_point,Onboarding,
+168,2026-11-05,support_tickets,The help center articles are outdated and did not solve my problem.,pain_point,Support,
+169,2026-11-06,support_tickets,"Page load times are terrible, searching feedback lags for several seconds.",pain_point,Performance,
+170,2026-11-06,support_tickets,There is a bug where filters reset after refreshing the page.,pain_point,Reliability,
+171,2026-11-06,support_tickets,The dashboard loads slowly when I open a large workspace.,pain_point,Performance,
+172,2026-11-06,support_tickets,The dashboard loads slowly when I open a large workspace.,pain_point,Performance,
+173,2026-11-07,app_reviews,"I get duplicate notification emails for the same comment, it is annoying.",pain_point,Notifications,
+174,2026-11-07,feature_requests,"Please add a dark mode, the white screen hurts at night.",feature_request,,F4-dark-mode
+175,2026-11-09,interviews,Push notifications stopped working after the last update.,pain_point,Notifications,
+176,2026-11-10,survey,Alerts arrive hours after the event so they are useless.,pain_point,Notifications,
+177,2026-11-10,app_reviews,"Support was quick and very helpful, solved my issue in minutes.",praise,Support,
+178,2026-11-10,feature_requests,Would love Slack integration to get weekly theme digests.,feature_request,,F5-slack-alerts
+179,2026-11-10,app_reviews,"New users get lost when creating their first workspace, the setup steps are unclear.",pain_point,Onboarding,
+180,2026-11-10,survey,Reports take forever to generate and the app becomes unresponsive.,pain_point,Performance,
+181,2026-11-11,survey,Nobody replied to my support request and I had to ask twice.,pain_point,Support,
+182,2026-11-11,survey,Our team has five product managers using the workspace.,neutral,,
+183,2026-11-11,survey,The onboarding process is confusing and takes too long.,pain_point,Onboarding,
+184,2026-11-11,feature_requests,Would love an integration with Jira for creating tickets.,feature_request,,F3-jira-integration
+185,2026-11-11,app_reviews,The dashboard loads slowly when I open a large workspace.,pain_point,Performance,
+186,2026-11-12,survey,The dashboard loads slowly when I open a large workspace.,pain_point,Performance,
+187,2026-11-13,support_tickets,The jump from the starter plan to the pro plan is too steep and unfair.,pain_point,Pricing,
+188,2026-11-13,feature_requests,"Please add a dark mode, the white screen hurts at night.",feature_request,,F4-dark-mode
+189,2026-11-13,support_tickets,There is a bug where filters reset after refreshing the page.,pain_point,Reliability,
+190,2026-11-13,interviews,The theme summaries are excellent and save us hours every week.,praise,Insights,
+191,2026-11-14,interviews,Exports fail with a server error about once a day.,pain_point,Reliability,
+192,2026-11-14,survey,"The roadmap timeline is great, planning with it is so much easier.",praise,Roadmap,
+193,2026-11-14,app_reviews,The app crashes whenever I upload a CSV with more than 5000 rows.,pain_point,Reliability,
+194,2026-11-15,survey,The app is very slow and sometimes freezes when I import a big file.,pain_point,Performance,
+195,2026-11-15,app_reviews,"Page load times are terrible, searching feedback lags for several seconds.",pain_point,Performance,
+196,2026-11-15,feature_requests,We need the ability to export summaries as PDF files.,feature_request,,F1-export-pdf
+197,2026-11-16,survey,The theme summaries are excellent and save us hours every week.,praise,Insights,
+198,2026-11-16,interviews,The sync broke again and my data went missing for an hour.,pain_point,Reliability,
+199,2026-11-16,interviews,Signing up was easy but the onboarding tutorial is hard to follow.,pain_point,Onboarding,
+200,2026-11-16,interviews,Exports fail with a server error about once a day.,pain_point,Reliability,
+201,2026-11-17,support_tickets,The jump from the starter plan to the pro plan is too steep and unfair.,pain_point,Pricing,
+202,2026-11-17,interviews,Alerts arrive hours after the event so they are useless.,pain_point,Notifications,
+203,2026-11-17,feature_requests,Can you add Jira sync so insights become tickets automatically?,feature_request,,F3-jira-integration
+204,2026-11-18,feature_requests,Add REST API endpoints for the themes data.,feature_request,,F6-api-access
+205,2026-11-18,survey,The dashboard loads slowly when I open a large workspace.,pain_point,Performance,
+206,2026-11-18,feature_requests,I wish I could filter feedback by user segment or plan.,feature_request,,F2-segment-filter
+207,2026-11-18,support_tickets,"Performance has degraded, everything feels slow lately.",pain_point,Performance,
+208,2026-11-19,support_tickets,The pricing is too expensive for small teams.,pain_point,Pricing,
+209,2026-11-19,feature_requests,Please add export to PDF for reports.,feature_request,,F1-export-pdf
+210,2026-11-19,survey,"Performance has degraded, everything feels slow lately.",pain_point,Performance,
+211,2026-11-20,feature_requests,It would be nice to have a dark theme option.,feature_request,,F4-dark-mode
+212,2026-11-20,support_tickets,The dashboard loads slowly when I open a large workspace.,pain_point,Performance,
+213,2026-11-20,interviews,The app crashes whenever I upload a CSV with more than 5000 rows.,pain_point,Reliability,
+214,2026-11-20,support_tickets,Reports take forever to generate and the app becomes unresponsive.,pain_point,Performance,
+215,2026-11-21,interviews,Alerts arrive hours after the event so they are useless.,pain_point,Notifications,
+216,2026-11-21,app_reviews,Customer support was unhelpful and just sent generic links.,pain_point,Support,
+217,2026-11-22,app_reviews,"I love the new roadmap view, it is clear and helpful for planning.",praise,Roadmap,
+218,2026-11-22,app_reviews,"I keep getting an error message when saving my work, it fails randomly.",pain_point,Reliability,
